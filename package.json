@@ -1,0 +1,28 @@
+{
+  "name": "gamyam",
+  "version": "1.0.0",
+  "description": "Set goals, finish them with proof, earn stars and climb the world leaderboard.",
+  "scripts": {
+    "icons": "node scripts/icons.mjs",
+    "build": "node scripts/build.mjs",
+    "sync": "npm run build && cap sync android",
+    "test": "node --test"
+  },
+  "author": "Sivaram Marpu",
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/share": "^8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1",
+    "@fontsource-variable/anek-telugu": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.94.0"
+  },
+  "private": true,
+  "type": "module"
+}

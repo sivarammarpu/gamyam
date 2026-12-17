@@ -1,0 +1,11 @@
+{
+  "appId": "com.sivarammarpu.gamyam",
+  "appName": "Gamyam",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
